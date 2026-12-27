@@ -108,6 +108,7 @@ class SinkSampler:
                 f"size {hidden_size}"
             )
         self.config = config
+        self.rejection = True  # settled feature (cluster_features._SETTLED): sink rejection enabled
         self.max_num_reqs = max_num_reqs
         self.hidden_size = hidden_size
         self.vocab_size = vocab_size
