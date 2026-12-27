@@ -715,7 +715,7 @@
       "kv_offload": {
         "enabled": true,
         "backend": "spark_nvme",
-        "capacity_gb": 96,
+        "capacity_gb": 88,
         "min_offload_tokens": 1024,
         "read_qd": 32,
         "write_qd": 2,
