@@ -27,7 +27,7 @@
     "name": "spark-ds41f",
     "image": "spark-ds41f:1221",
     "expected_labels": {
-      "local.spark-ds41f.spark_ds41.tree": "52cdb5433360d3c73891611b2534dd114f3f1d000a28fce19bd2c3022c2d656f",
+      "local.spark-ds41f.spark_ds41.tree": "e3602d843b6c77e10ebd09f0d0c71ee5286a2ef9ffd239694cd6ef2e4980ffa5",
       "local.spark-ds41f.sparknet.tree": "252987a9963576dc3f83dd6deb49fadb2b75361b",
       "local.spark-ds41f.tilelang.tree": "8a2a6bc6baa90703ce70297d3ee3de577a9cb37e",
       "local.spark-ds41f.vllm.tree": "93a72cf82b90f0e4df0abf4dd8ec16af661f3008",
